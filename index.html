@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kacper Duży</title>
+  <meta name="description" content="Kacper Duży, junior data analyst. Projekty: Python, SQL, Power BI.">
+  <style>
+    :root {
+      --ink: #191919;
+      --ink-2: #555b66;
+      --line: #e7e7e7;
+      --page: #f7f8fa;
+      --card: #ffffff;
+      --accent: #1b64be;
+      --accent-soft: #eaf2fd;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      color: var(--ink);
+      background: var(--page);
+      line-height: 1.6;
+    }
+    main { max-width: 860px; margin: 0 auto; padding: 56px 24px 72px; }
+    header { margin-bottom: 48px; }
+    h1 { font-size: 2.1rem; line-height: 1.2; margin: 0 0 6px; }
+    .role { font-size: 1.15rem; color: var(--accent); font-weight: 600; margin: 0 0 18px; }
+    .bio { color: var(--ink-2); max-width: 640px; margin: 0 0 22px; }
+    .links { display: flex; flex-wrap: wrap; gap: 10px; padding: 0; margin: 0; list-style: none; }
+    .links a {
+      display: inline-block; padding: 8px 16px; border-radius: 8px;
+      border: 1px solid var(--line); background: var(--card);
+      color: var(--ink); text-decoration: none; font-weight: 500;
+    }
+    .links a:hover, .links a:focus-visible { border-color: var(--accent); color: var(--accent); }
+    .links a.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+    .links a.primary:hover, .links a.primary:focus-visible { background: #0f4a96; color: #fff; }
+    h2 { font-size: 1.25rem; margin: 0 0 16px; }
+    section { margin-bottom: 44px; }
+    .skills { display: flex; flex-wrap: wrap; gap: 8px; padding: 0; margin: 0; list-style: none; }
+    .skills li {
+      background: var(--accent-soft); color: #0f4a96; border-radius: 999px;
+      padding: 4px 14px; font-size: 0.95rem; font-weight: 500;
+    }
+    .card {
+      background: var(--card); border: 1px solid var(--line); border-radius: 14px;
+      padding: 28px; box-shadow: 0 1px 2px rgba(0,0,0,0.04);
+    }
+    .card h3 { font-size: 1.35rem; line-height: 1.3; margin: 0 0 6px; }
+    .tags { color: var(--ink-2); font-size: 0.92rem; margin: 0 0 16px; }
+    .card p { margin: 0 0 14px; }
+    figure { margin: 20px 0; }
+    figure img { width: 100%; height: auto; border: 1px solid var(--line); border-radius: 8px; }
+    .card ul { padding-left: 20px; margin: 0 0 18px; }
+    .card ul.links { padding-left: 0; margin: 0; }
+    footer a { color: var(--accent); }
+    .card li { margin-bottom: 6px; }
+    footer { color: var(--ink-2); font-size: 0.9rem; border-top: 1px solid var(--line); padding-top: 20px; }
+    @media (max-width: 600px) {
+      main { padding-top: 32px; }
+      h1 { font-size: 1.7rem; }
+      .card { padding: 20px; }
+    }
+  </style>
+</head>
+<body>
+<main>
+
+  <header>
+    <h1>Kacper Duży</h1>
+    <p class="role">Junior Data Analyst</p>
+    <p class="bio">
+      Kończę studia inżynierskie z informatyki. Szukam pracy jako analityk danych lub BI.
+    </p>
+    <ul class="links">
+      <li><a class="primary" href="mailto:kacperduzy2003@gmail.com">E-mail</a></li>
+      <li><a href="https://www.linkedin.com/in/kacper-du%C5%BCy-2414572a3/">LinkedIn</a></li>
+      <li><a href="https://github.com/SANIKOSEK">GitHub</a></li>
+    </ul>
+  </header>
+
+  <section aria-labelledby="umiejetnosci">
+    <h2 id="umiejetnosci">Narzędzia</h2>
+    <ul class="skills">
+      <li>Python (pandas)</li>
+      <li>SQL</li>
+      <li>Power BI</li>
+      <li>Git</li>
+    </ul>
+  </section>
+
+  <section aria-labelledby="projekty">
+    <h2 id="projekty">Projekty</h2>
+
+    <article class="card">
+      <h3>Czy spóźniona dostawa psuje ocenę sklepu?</h3>
+      <p class="tags">Python, SQL, Power BI</p>
+
+      <p>
+        Analiza ok. 100 tys. zamówień z brazylijskiego sklepu internetowego Olist
+        (publiczne dane z Kaggle, lata 2016-2018). Sprawdziłem, jak spóźnione dostawy
+        wpływają na oceny klientów i w których regionach spóźnień jest najwięcej.
+      </p>
+
+      <p><strong>Wyniki</strong></p>
+      <ul>
+        <li>6,8% zamówień dotarło po terminie.</li>
+        <li>Średnia ocena przy dostawie na czas: 4,29, przy spóźnieniu: 2,27.</li>
+        <li>Spóźnione zamówienia dały 32,5% wszystkich ocen 1 i 2 gwiazdki.</li>
+      </ul>
+
+      <figure>
+        <img src="olist_ocena.png" width="1922" height="997"
+             alt="Wykres kolumnowy: średnia ocena wynosi 4,2-4,3 przy dostawie przed terminem, 3,3 przy spóźnieniu 1-3 dni i ok. 1,7 przy spóźnieniu ponad tydzień.">
+      </figure>
+
+      <p><strong>Co zrobiłem</strong></p>
+      <ul>
+        <li>Wyczyściłem dane w Pythonie i załadowałem je do bazy SQLite.</li>
+        <li>Napisałem 8 zapytań SQL.</li>
+        <li>Przygotowałem dane do dashboardu w Power BI (dashboard w trakcie).</li>
+      </ul>
+
+      <ul class="links">
+        <li><a class="primary" href="https://github.com/SANIKOSEK/Czy-spozniona-dostawa-psuje-ocene-sklepu">Zobacz na GitHubie</a></li>
+      </ul>
+    </article>
+  </section>
+
+  <footer>
+    <a href="mailto:kacperduzy2003@gmail.com">kacperduzy2003@gmail.com</a> · Tychy, Katowice
+  </footer>
+
+</main>
+</body>
+</html>
